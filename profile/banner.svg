@@ -1,16 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" fill="none">
-  <rect width="800" height="200" rx="16" fill="#0D1117"/>
-  <rect x="0.5" y="0.5" width="799" height="199" rx="15.5" stroke="#1E293B"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" fill="none">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#161E2B" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="840" height="240" rx="16" fill="#0D1117"/>
+  <rect width="840" height="240" rx="16" fill="url(#grid)" opacity="0.7"/>
+  <rect x="0.5" y="0.5" width="839" height="239" rx="15.5" stroke="#1E293B"/>
+
+  <!-- Top-right live status pill -->
+  <rect x="652" y="22" width="164" height="26" rx="13" fill="#0F2922" stroke="#10B981" stroke-opacity="0.35"/>
+  <circle cx="668" cy="35" r="3.5" fill="#10B981"/>
+  <text x="680" y="39" fill="#10B981" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.5">OPEN SOURCE ORG</text>
 
   <!-- Open Hexagonal Brackets -->
-  <path d="M 101 51 L 61 74 L 61 126 L 101 149" stroke="#F8FAFC" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 111 51 L 151 74 L 151 126 L 111 149" stroke="#F8FAFC" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 101 71 L 61 94 L 61 146 L 101 169" stroke="#F8FAFC" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 111 71 L 151 94 L 151 146 L 111 169" stroke="#F8FAFC" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
 
   <!-- Geometric S Mark -->
-  <path d="M 127 83 L 106 71 L 85 83 L 85 93 L 127 109 L 127 119 L 106 131 L 85 119" stroke="#10B981" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 127 103 L 106 91 L 85 103 L 85 113 L 127 129 L 127 139 L 106 151 L 85 139" stroke="#10B981" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <!-- Wordmark -->
-  <text x="190" y="92" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.5">Open SORS</text>
-  <text x="190" y="122" fill="#10B981" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0.4">SECURE OPEN RESOURCE SUITE</text>
-  <text x="190" y="148" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Auditable security tools and open developer utilities. Zero lock-in.</text>
+  <!-- Title & Tagline -->
+  <text x="196" y="102" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.8">Open SORS</text>
+  <text x="196" y="130" fill="#10B981" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="0.8">SOVEREIGN OPEN RESOURCE SUITE</text>
+  <text x="196" y="156" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Privacy-first open-source apps, developer tools, and self-hosted utilities.</text>
+
+  <!-- Minimal Tag Pills -->
+  <rect x="196" y="176" width="118" height="26" rx="6" fill="#131B26" stroke="#1E293B"/>
+  <text x="255" y="193" text-anchor="middle" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Privacy-First</text>
+
+  <rect x="324" y="176" width="122" height="26" rx="6" fill="#131B26" stroke="#1E293B"/>
+  <text x="385" y="193" text-anchor="middle" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Zero Tracking</text>
+
+  <rect x="456" y="176" width="112" height="26" rx="6" fill="#131B26" stroke="#1E293B"/>
+  <text x="512" y="193" text-anchor="middle" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Self-Hosted</text>
 </svg>
