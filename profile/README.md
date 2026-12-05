@@ -4,28 +4,51 @@
 
 <br />
 
-**Open SORS** (*Secure Open Resource Suite*) is an independent open-source collective building lightweight, auditable security tools and developer utilities.
+**Open SORS** (*Secure Open Resource Suite*) is an open-source organization building and releasing practical security tools, developer CLIs, and self-hostable utilities — designed to be transparent, auditable, and free from vendor lock-in.
+
+<br />
+
+### Focus Areas
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <strong>Security First</strong><br />
-      <sub>Small attack surface, reproducible builds, and clear threat models across every repository.</sub>
+    <td width="50%" valign="top">
+      <strong>Security &amp; Auditing</strong><br />
+      <sub>Lightweight scanners, config checks, and hardening tools with a minimal attack surface.</sub>
     </td>
-    <td width="33%" valign="top">
-      <strong>Open by Default</strong><br />
-      <sub>Permissive licensing, transparent roadmaps, and self-hostable tools with no vendor lock-in.</sub>
+    <td width="50%" valign="top">
+      <strong>Developer CLIs &amp; SDKs</strong><br />
+      <sub>Fast, dependency-light command-line tools built for local workflows and CI/CD pipelines.</sub>
     </td>
-    <td width="33%" valign="top">
-      <strong>Minimal &amp; Fast</strong><br />
-      <sub>Focused utilities with minimal dependencies — built to run cleanly in CI and local terminals.</sub>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Self-Hosted Utilities</strong><br />
+      <sub>Open-source apps and services you can deploy on your own infrastructure with full data control.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Templates &amp; Standards</strong><br />
+      <sub>Reusable workflows, security baselines, and guides shared openly with the community.</sub>
     </td>
   </tr>
 </table>
 
 <br />
 
-### Contributing & Security
+### Open-Source Releases
 
-- **Bugs & Features** — Open an issue or pull request in the relevant repository.
-- **Security Disclosures** — Please report vulnerabilities privately via GitHub Security Advisories before public disclosure.
+New tools and libraries are published here as they are ready for public use:
+
+| Project | Category | Status |
+| --- | --- | --- |
+| *Upcoming releases* | Security · CLI · DevTools | `In Progress` |
+
+*(Check the **Repositories** tab above for the latest releases and source code.)*
+
+<br />
+
+### Contributing &amp; Security
+
+- **Contributions** — Bug reports, feature ideas, and pull requests are welcome across all repositories.
+- **Security Disclosures** — Please report vulnerabilities privately using GitHub Security Advisories before public disclosure.
+- **Licensing** — All projects are open-source by default (see each repository's `LICENSE` file).
