@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" fill="none">
+  <rect width="800" height="200" rx="16" fill="#0D1117"/>
+  <rect x="0.5" y="0.5" width="799" height="199" rx="15.5" stroke="#1E293B"/>
+
+  <!-- Open Hexagonal Brackets -->
+  <path d="M 101 51 L 61 74 L 61 126 L 101 149" stroke="#F8FAFC" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 111 51 L 151 74 L 151 126 L 111 149" stroke="#F8FAFC" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Geometric S Mark -->
+  <path d="M 127 83 L 106 71 L 85 83 L 85 93 L 127 109 L 127 119 L 106 131 L 85 119" stroke="#10B981" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Wordmark -->
+  <text x="190" y="92" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.5">Open SORS</text>
+  <text x="190" y="122" fill="#10B981" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0.4">SECURE OPEN RESOURCE SUITE</text>
+  <text x="190" y="148" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Auditable security tools and open developer utilities. Zero lock-in.</text>
+</svg>
